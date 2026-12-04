@@ -1,0 +1,11 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "../.tmp-test",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "rootDir": ".."
+  },
+  "include": ["engine.test.ts", "../src/engine/**/*.ts", "../src/data/**/*.ts", "../src/types/**/*.ts"]
+}
